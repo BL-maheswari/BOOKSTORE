@@ -1,0 +1,33 @@
+<div class="book-container">
+
+  <div
+    class="book-card"
+    *ngFor="let book of books">
+
+    <img
+  [src]="book.image"
+  alt="Book Image">
+
+    <h2>
+      {{ book.title }}
+    </h2>
+
+    <h4>
+      {{ book.author }}
+    </h4>
+
+    <p>
+      {{ book.category }}
+    </p>
+
+    <p>
+      {{ book.description }}
+    </p>
+
+    <h3>
+      ₹ {{ book.price }}
+    </h3>
+
+  </div>
+
+</div>

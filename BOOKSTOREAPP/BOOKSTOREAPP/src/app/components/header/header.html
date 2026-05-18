@@ -1,0 +1,140 @@
+<mat-toolbar class="header">
+
+  <!-- LEFT SIDE LOGO -->
+
+  <div class="logo-section">
+
+    <img
+      src="https://cdn-icons-png.flaticon.com/512/3145/3145765.png"
+      alt="Book Logo"
+      class="logo-image"
+    >
+
+    <div class="logo-text">
+
+      <span class="brand-name">BookStore</span>
+
+      <span class="brand-subtitle">
+        Explore Your Knowledge
+      </span>
+
+    </div>
+
+  </div>
+
+
+  <!-- SEARCH BAR -->
+
+  <div class="search-container">
+
+    <mat-form-field
+      appearance="outline"
+      class="search-field"
+    >
+
+      <mat-icon matPrefix>
+        search
+      </mat-icon>
+
+      <input
+        matInput
+        type="text"
+        placeholder="Search for Books, Authors and More"
+        [(ngModel)]="searchText"
+      >
+
+    </mat-form-field>
+
+  </div>
+
+
+  <!-- RIGHT SIDE MENU -->
+
+  <div class="right-menu">
+
+
+    <!-- LOCATION -->
+
+    <button mat-button class="menu-btn">
+
+      <mat-icon>
+        location_on
+      </mat-icon>
+
+      <span>Location</span>
+
+    </button>
+
+
+    <!-- WISHLIST -->
+
+    <button
+      mat-icon-button
+      matBadge="{{wishlistCount}}"
+      matBadgeColor="warn"
+    >
+
+      <mat-icon>
+        favorite_border
+      </mat-icon>
+
+    </button>
+
+
+  <!-- ACCOUNT -->
+
+<button
+  mat-button
+  class="menu-btn"
+  [matMenuTriggerFor]="accountMenu"
+>
+
+  <mat-icon>
+    account_circle
+  </mat-icon>
+
+  <span>Account</span>
+
+</button>
+
+
+<!-- MENU -->
+
+<mat-menu #accountMenu="matMenu">
+
+  <button
+    mat-menu-item
+   [routerLink]="['/login']"
+  >
+    Login
+  </button>
+
+  <button
+    mat-menu-item
+    [routerLink]="['/register']"
+  >
+    Registration
+  </button>
+
+</mat-menu>
+
+    
+
+
+    <!-- CART -->
+
+    <button
+      mat-icon-button
+      matBadge="{{cartCount}}"
+      matBadgeColor="primary"
+    >
+
+      <mat-icon>
+        shopping_cart
+      </mat-icon>
+
+    </button>
+
+  </div>
+
+</mat-toolbar>

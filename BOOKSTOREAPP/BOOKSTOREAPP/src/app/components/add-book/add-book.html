@@ -1,0 +1,46 @@
+<div class="form-container">
+
+  <h1>Add Book</h1>
+
+  <form
+    [formGroup]="bookForm"
+    (ngSubmit)="addBook()">
+
+    <input
+      type="text"
+      placeholder="Book Title"
+      formControlName="title" />
+
+    <input
+      type="text"
+      placeholder="Author"
+      formControlName="author" />
+
+    <input
+      type="number"
+      placeholder="Price"
+      formControlName="price" />
+
+    <input
+      type="text"
+      placeholder="Image Path"
+      formControlName="image" />
+
+    <input
+      type="text"
+      placeholder="Category"
+      formControlName="category" />
+
+    <textarea
+      placeholder="Description"
+      formControlName="description"></textarea>
+
+    <button type="submit">
+
+      Add Book
+
+    </button>
+
+  </form>
+
+</div>

@@ -1,0 +1,23 @@
+<div class="feature-container">
+
+  <div class="category"
+       *ngFor="let category of categories">
+
+    <span class="category-title">
+      {{ category.type }}
+    </span>
+
+    <div class="dropdown">
+
+      <div class="book-name"
+           *ngFor="let book of category.books">
+
+        {{ book }}
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

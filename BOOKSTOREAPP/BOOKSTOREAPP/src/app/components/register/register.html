@@ -1,0 +1,49 @@
+<!-- registration.component.html -->
+
+<div class="page">
+
+  <div class="brand">
+    <h1 class="logo">
+      <span class="g">G</span>
+      <span class="o1">o</span>
+      <span class="o2">o</span>
+      <span class="g2">g</span>
+      <span class="l">l</span>
+      <span class="e">e</span>
+    </h1>
+    <p>Create your Account</p>
+  </div>
+
+  <div class="card">
+
+    <h2>Sign Up</h2>
+
+    <div class="input-group">
+      <input #username type="text" required />
+      <label>Username</label>
+    </div>
+
+    <div class="input-group">
+      <input #email type="email" required />
+      <label>Email</label>
+    </div>
+
+    <div class="input-group">
+      <input #password type="password" required />
+      <label>Password</label>
+    </div>
+
+    <button (click)="register(username.value, email.value, password.value)">
+      Create Account
+    </button>
+
+    <p class="login-link">
+  Already have an account?
+  <a routerLink="/login">Login here</a>
+</p>
+
+  </div>
+
+</div>
+
+
